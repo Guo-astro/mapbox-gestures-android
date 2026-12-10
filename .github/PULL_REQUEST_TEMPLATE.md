@@ -1,0 +1,1 @@
+- [ ] I guarantee that this contribution was not authored in Russia, Belarus, or China. See [Restricted locations](https://github.com/mapbox/mapbox-gestures-android/blob/master/CONTRIBUTING.md#restricted-locations).

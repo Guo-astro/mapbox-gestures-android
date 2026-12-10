@@ -10,6 +10,12 @@ We welcome contributions to this gestures repository. If you're interested in he
 
 - Mapbox uses checkstyle to enforce good Java code standards. CI will fail if your PR contains any mistakes. 
 
+## Restricted locations
+
+Mapbox cannot accept contributions that were written in Russia, Belarus, or China. This applies to where you were located when you wrote the change.
+
+When you open a pull request, confirm this in the pull request template. Mapbox reviewers make reasonable efforts to establish where contributors are located.
+
 # Code of conduct
 Everyone is invited to participate in Mapbox’s open source projects and public discussions: we want to create a welcoming and friendly environment. Harassment of participants or other unethical and unprofessional behavior will not be tolerated in our spaces. The [Contributor Covenant](http://contributor-covenant.org) applies to all projects under the Mapbox organization and we ask that you please read [the full text](http://contributor-covenant.org/version/1/2/0/).
 
